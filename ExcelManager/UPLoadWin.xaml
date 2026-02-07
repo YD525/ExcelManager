@@ -1,0 +1,99 @@
+﻿<Window x:Class="ExcelManager.UPLoadWin"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ExcelManager" 
+        xmlns:svgc="http://sharpvectors.codeplex.com/svgc/"
+        mc:Ignorable="d"
+        Title="UPLoadWin" Height="450" Width="700" Loaded="Window_Loaded" ShowInTaskbar="False" WindowStartupLocation="CenterScreen">
+    <Window.Style>
+        <Style TargetType="Window">
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="WindowStyle" Value="None" />
+            <Setter Property="ResizeMode" Value="CanResize" />
+            <Setter Property="AllowsTransparency" Value="True" />
+            <Setter Property="WindowChrome.WindowChrome">
+                <Setter.Value>
+                    <WindowChrome CaptionHeight="25" ResizeBorderThickness="0"/>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Style>
+
+    <Border BorderThickness="22" CornerRadius="16" SnapsToDevicePixels="True" Margin="10">
+
+        <Border.Effect>
+            <DropShadowEffect BlurRadius="8" Direction="2" ShadowDepth="0" Color="#FF05559A" Opacity="0.8" />
+        </Border.Effect>
+        <Border BorderThickness="0"  Margin="-3 -3 -3 -3" CornerRadius="15" SnapsToDevicePixels="True"  Background="White" MouseLeftButtonDown="Head_MouseLeftButtonDown">
+            <Grid
+                >
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="60"/>
+                    <RowDefinition Height="1*"/>
+                    <RowDefinition Height="50"/>
+                </Grid.RowDefinitions>
+
+                <Label Grid.Column="0" Grid.ColumnSpan="2" HorizontalAlignment="Center" VerticalAlignment="Center" FontWeight="Bold" FontSize="21">
+                    选择填报模板
+                </Label>
+
+                <Label HorizontalAlignment="Right" VerticalAlignment="Center" FontSize="20" Margin="0 0 10 0" MouseDown="Label_MouseDown" Cursor="Hand">
+                    ×
+                </Label>
+
+                <Grid Grid.Row="1" Margin="0 20 0 20">
+                    <StackPanel Orientation="Vertical" VerticalAlignment="Center">
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0 0 0 20">
+                            <Label FontSize="15" VerticalAlignment="Center" Margin="0 0 20 0">
+                                上传模板
+                            </Label>
+                            <Border BorderThickness="0.5" BorderBrush="Black" Width="250" Height="50">
+                                <Grid Background="White" Cursor="Hand" PreviewMouseDown="SelectFile">
+                                    <StackPanel Orientation="Horizontal">
+                                        <svgc:SvgViewbox Name="UPLoadIco" Stretch="Uniform" Width="21" Height="21" ForceCursor="True" Cursor="Hand" Margin="40 0 0 0"/>
+                                        <Label VerticalAlignment="Center">
+                                            上传文件 (仅支持xls、xlsx))
+                                        </Label>
+                                    </StackPanel>
+                                </Grid>
+                            </Border>
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0 0 0 20">
+                            
+                            <Label FontSize="15" VerticalAlignment="Center" Margin="0 0 20 0">
+                                模板名称
+                            </Label>
+                            <TextBox Name="TemplateName" Width="250" VerticalContentAlignment="Center">
+                            </TextBox>
+
+                        </StackPanel>
+                    </StackPanel>
+                </Grid>
+
+                <Grid Grid.Row="2">
+                    
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                        <Border BorderBrush="#FF169BD5" BorderThickness="1" CornerRadius="8,8,8,8" Margin="20 0 0 0" Height="30" Width="80" Background="#FF169BD5" Cursor="Hand"  VerticalAlignment="Center" PreviewMouseDown="AnyBtnClick">
+                            <Label  Foreground="White" HorizontalContentAlignment="Center" VerticalContentAlignment="Center">
+                                确认上传
+                            </Label>
+                        </Border>
+
+                        <Border BorderBrush="#FF838383" BorderThickness="1" CornerRadius="8,8,8,8" Margin="20 0 0 0" Height="30" Width="80" Background="#FF838383" Cursor="Hand"  VerticalAlignment="Center" PreviewMouseDown="AnyBtnClick">
+                            <Label  Foreground="White" HorizontalContentAlignment="Center" VerticalContentAlignment="Center">
+                                取消
+                            </Label>
+                        </Border>
+                    </StackPanel>
+                 
+                </Grid>
+            </Grid>
+
+
+        </Border>
+
+    </Border>
+</Window>

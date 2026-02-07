@@ -1,0 +1,28 @@
+﻿  pch.cpp
+D:\YSCode\MuCmd\MessageControl\pch.cpp(42,15): warning C4101: “Error”: 未引用的局部变量
+D:\YSCode\MuCmd\MessageControl\pch.cpp(61,15): warning C4101: “Error”: 未引用的局部变量
+D:\YSCode\MuCmd\MessageControl\pch.cpp(96,15): warning C4101: “Error”: 未引用的局部变量
+D:\YSCode\MuCmd\MessageControl\pch.cpp(131,15): warning C4101: “Error”: 未引用的局部变量
+D:\YSCode\MuCmd\MessageControl\pch.cpp(166,15): warning C4101: “Error”: 未引用的局部变量
+D:\YSCode\MuCmd\MessageControl\pch.cpp(183,15): warning C4101: “Error”: 未引用的局部变量
+D:\YSCode\MuCmd\MessageControl\pch.cpp(197,15): warning C4101: “Error”: 未引用的局部变量
+D:\YSCode\MuCmd\MessageControl\pch.cpp(234,15): warning C4101: “Error”: 未引用的局部变量
+D:\YSCode\MuCmd\MessageControl\pch.cpp(270,15): warning C4101: “Error”: 未引用的局部变量
+D:\YSCode\MuCmd\MessageControl\pch.cpp(307,15): warning C4101: “Error”: 未引用的局部变量
+D:\YSCode\MuCmd\MessageControl\pch.cpp(328,15): warning C4101: “Error”: 未引用的局部变量
+D:\YSCode\MuCmd\MessageControl\pch.cpp(368,15): warning C4101: “Error”: 未引用的局部变量
+D:\YSCode\MuCmd\MessageControl\pch.cpp(403,15): warning C4101: “Error”: 未引用的局部变量
+D:\YSCode\MuCmd\MessageControl\pch.cpp(421,15): warning C4101: “Error”: 未引用的局部变量
+D:\YSCode\MuCmd\MessageControl\pch.cpp(442,15): warning C4101: “Error”: 未引用的局部变量
+D:\YSCode\MuCmd\MessageControl\pch.cpp(465,15): warning C4101: “Error”: 未引用的局部变量
+D:\YSCode\MuCmd\MessageControl\pch.cpp(500,15): warning C4101: “Error”: 未引用的局部变量
+D:\YSCode\MuCmd\MessageControl\pch.cpp(538,15): warning C4101: “Error”: 未引用的局部变量
+D:\YSCode\MuCmd\MessageControl\pch.cpp(573,15): warning C4101: “Error”: 未引用的局部变量
+D:\YSCode\MuCmd\MessageControl\pch.cpp(632,15): warning C4101: “Error”: 未引用的局部变量
+  dllmain.cpp
+    正在创建库 D:\YSCode\MuCmd\x64\Release\MessageControl.lib 和对象 D:\YSCode\MuCmd\x64\Release\MessageControl.exp
+  正在生成代码
+  Previous IPDB not found, fall back to full compilation.
+  All 35 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  已完成代码的生成
+  MessageControl.vcxproj -> D:\YSCode\MuCmd\x64\Release\MessageControl.dll

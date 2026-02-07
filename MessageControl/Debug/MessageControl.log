@@ -1,0 +1,31 @@
+﻿  pch.cpp
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(38,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(76,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(95,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(130,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(165,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(200,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(235,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(270,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(287,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(301,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(335,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(371,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(408,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(428,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(466,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(501,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(519,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(540,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(553,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(564,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(587,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(622,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(660,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(695,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(713,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(771,15): warning C4101: 'Error': unreferenced local variable
+C:\Users\52508\source\repos\ExcelManager\MessageControl\pch.cpp(568): warning C4715: 'DoubleClickTargetMy': not all control paths return a value
+  dllmain.cpp
+     Creating library C:\Users\52508\source\repos\ExcelManager\Debug\MessageControl.lib and object C:\Users\52508\source\repos\ExcelManager\Debug\MessageControl.exp
+  MessageControl.vcxproj -> C:\Users\52508\source\repos\ExcelManager\Debug\MessageControl.dll
